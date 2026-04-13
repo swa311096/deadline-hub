@@ -83,9 +83,6 @@ export function ItemDetailModal({
             Open in LMS
           </a>
         ) : null}
-        <div className="rounded-lg bg-stone-50 px-3 py-2 text-xs text-stone-500">
-          Priority score (internal): <span className="font-mono text-stone-700">{item.priorityScore}</span>
-        </div>
       </div>
     </Modal>
   )
