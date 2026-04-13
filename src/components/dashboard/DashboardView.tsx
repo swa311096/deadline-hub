@@ -5,6 +5,7 @@ import { useHubData } from '../../hooks/useHubData'
 import { filterDashboardItems, type DashboardFilters } from '../../utils/filters'
 import { groupDashboardItems, type DashboardBucket } from '../../utils/grouping'
 import { ProfessorEmailSignals } from './ProfessorEmailSignals'
+import { ScheduleCongestionChart } from './ScheduleCongestionChart'
 import { ItemDetailModal } from '../items/ItemDetailModal'
 import { ItemRow } from '../items/ItemRow'
 
@@ -150,6 +151,8 @@ export function DashboardView() {
           </button>
         </div>
       </section>
+
+      <ScheduleCongestionChart items={filtered} />
 
       <section className="space-y-6">
         <h2 className="text-sm font-semibold text-stone-900">By urgency</h2>
